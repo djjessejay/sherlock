@@ -1,10 +1,9 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BoardGameGeek
+Championat
 Chatujme.cz
 Codolio
 DeviantArt
@@ -16,10 +15,10 @@ Hubski
 Instapaper
 Itch.io
 Linktree
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
+Pychess
 Rarible
 Realmeye
 Reddit
@@ -29,9 +28,11 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
@@ -41,5 +42,5 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
-xHamster
