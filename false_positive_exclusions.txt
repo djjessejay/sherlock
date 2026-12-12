@@ -3,21 +3,21 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Carbonmade
 Championat
 Chatujme.cz
 Codolio
-DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+GitLab
 Hashnode
+Houzz
 Hubski
 Instapaper
 Linktree
 Memrise
-Minecraft
 ObservableHQ
-Odysee
 PCGamer
 Rarible
 Realmeye
@@ -28,8 +28,6 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Telegram
-TikTok
 Trakt
 TryHackMe
 Velomania
