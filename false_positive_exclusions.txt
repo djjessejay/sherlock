@@ -15,7 +15,6 @@ Hubski
 Instapaper
 Linktree
 Memrise
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
