@@ -3,6 +3,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Championat
 Chatujme.cz
 Codolio
@@ -13,6 +14,7 @@ Hashnode
 Houzz
 Hubski
 Instapaper
+Kongregate
 Linktree
 Memrise
 ObservableHQ
@@ -27,7 +29,6 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
