@@ -3,6 +3,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
 Championat
 Chatujme.cz
 Codolio
@@ -13,11 +14,9 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
-Itch.io
 Kongregate
 Linktree
 Memrise
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
