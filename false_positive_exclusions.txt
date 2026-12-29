@@ -1,12 +1,11 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Carbonmade
 Championat
 Chatujme.cz
+Codecademy
 Codolio
 DeviantArt
 Discord.bio
@@ -31,11 +30,9 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
-Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
@@ -45,5 +42,5 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
-xHamster
